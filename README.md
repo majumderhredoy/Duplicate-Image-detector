@@ -259,7 +259,7 @@ Edit `config.py` to tune the system:
 
 ## 👤 Author
 
-**Your Name**
+**Hredoy Majumder**
 - GitHub: [@majumderhredoy](https://github.com/majumderhredoy)
 
 ---
