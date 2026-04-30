@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+*.pyo
+.env
+data/images.db
+data/models/faiss.index
+data/models/faiss_ids.pkl
+.git
+.vscode
+tests/

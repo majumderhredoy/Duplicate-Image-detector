@@ -1,0 +1,25 @@
+# Web Framework
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+
+# Image Processing
+opencv-python==4.9.0.80
+Pillow==10.3.0
+imagehash==4.3.1
+
+# Deep Learning
+torch==2.3.0
+torchvision==0.18.0
+
+# Similarity Search
+faiss-cpu==1.8.0
+
+# Database
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+
+# Utilities
+numpy==1.26.4
+python-dotenv==1.0.1
+pydantic==2.7.1
